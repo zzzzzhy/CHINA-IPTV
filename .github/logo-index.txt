@@ -581,6 +581,7 @@ zgjt.png
 大爱电视.png
 天元围棋.png
 天津卫视.png
+天津卫视4K.png
 央广购物.png
 央视台球.png
 央视高网.png
@@ -626,7 +627,6 @@ zgjt.png
 年代新闻台.png
 幸福娱乐.png
 幸福空间居家台.png
-广东4K.png
 广东体育.png
 广东公共.png
 广东南方购物.png
@@ -721,6 +721,7 @@ zgjt.png
 江苏教育电视台.png
 江苏综艺.png
 江西卫视.png
+江西卫视4K.png
 江西少儿.png
 江西教育.png
 江西新闻.png
@@ -858,6 +859,7 @@ zgjt.png
 财富天下.png
 贵州公共.png
 贵州卫视.png
+贵州卫视4K.png
 贵州大众生活.png
 贵州影视文艺.png
 贵州生态乡村.png
@@ -883,6 +885,7 @@ zgjt.png
 采昌影剧.png
 重广融媒.png
 重庆卫视.png
+重庆卫视4K.png
 重庆少儿.png
 重庆影视.png
 重庆文体娱乐.png
