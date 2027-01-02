@@ -1,0 +1,208 @@
+#EXTM3U
+# 由 zzzzzhy/CHINA-IPTV 自动生成：同步上游 + 补全频道图标
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV1.png",CCTV1
+rtsp://10.11.187.39/PLTV/88888888/224/3221225648/10000100000000060000000000010564_0.smil
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV2.png",CCTV2
+rtsp://10.11.187.39/PLTV/88888888/224/3221225622/10000100000000060000000000010551_0.smil
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV4.png",CCTV4
+rtsp://10.11.187.39/PLTV/88888888/224/3221225522/10000100000000060000000000010501_0.smil
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV5%2B.png",CCTV5+
+rtsp://10.11.187.39/PLTV/88888888/224/3221225646/10000100000000060000000000010563_0.smil
+#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV7.png",CCTV7
+rtsp://10.11.187.39/PLTV/88888888/224/3221225718/10000100000000060000000000020397_0.smil
+#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV9.png",CCTV9
+rtsp://10.11.187.39/PLTV/88888888/224/3221225528/10000100000000060000000000010504_0.smil
+#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV10.png",CCTV10
+rtsp://10.11.187.39/PLTV/88888888/224/3221225714/10000100000000060000000000019716_0.smil
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV11.png",CCTV11
+rtsp://10.11.187.39/PLTV/88888888/224/3221225540/10000100000000060000000000010510_0.smil
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV12.png",CCTV12
+rtsp://10.11.187.39/PLTV/88888888/224/3221225536/10000100000000060000000000010508_0.smil
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV13.png",CCTV13
+rtsp://10.11.187.39/PLTV/88888888/224/3221225716/10000100000000060000000000019717_0.smil
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV14.png",CCTV14
+rtsp://10.11.187.39/PLTV/88888888/224/3221225614/10000100000000060000000000010547_0.smil
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV15.png",CCTV15
+rtsp://10.11.187.39/PLTV/88888888/224/3221225532/10000100000000060000000000010506_0.smil
+#EXTINF:-1 tvg-id="18" tvg-name="CCTV17" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CCTV17.png",CCTV17
+rtsp://10.11.187.39/PLTV/88888888/224/3221225605/10000100000000060000000001376733_0.smil
+#EXTINF:-1 tvg-id="25" tvg-name="CGTN" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CGTN.png",CGTN
+rtsp://10.11.187.39/PLTV/88888888/224/3221225520/10000100000000060000000000010500_0.smil
+#EXTINF:-1 tvg-id="25" tvg-name="CGTN" group-title="央视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CGTN.png",CGTN
+rtsp://10.11.187.39/PLTV/88888888/224/3221225587/10000100000000060000000000915792_0.smil
+#EXTINF:-1 tvg-id="87" tvg-name="安徽卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225586/10000100000000060000000000010533_0.smil
+#EXTINF:-1 tvg-id="90" tvg-name="北京卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225644/10000100000000060000000000010562_0.smil
+#EXTINF:-1 tvg-id="77" tvg-name="重庆卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225574/10000100000000060000000000010527_0.smil
+#EXTINF:-1 tvg-id="77" tvg-name="重庆卫视4K" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864K.png",重庆卫视4K
+rtsp://10.11.196.113/PLTV/88888888/224/3221226186/712509606.smil?+鉴权信息....
+#EXTINF:-1 tvg-id="80" tvg-name="东方卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225519/10000100000000060000000000015606_0.smil
+#EXTINF:-1 tvg-id="99" tvg-name="甘肃卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225556/10000100000000060000000000010518_0.smil
+#EXTINF:-1 tvg-id="82" tvg-name="广东卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225630/10000100000000060000000000010555_0.smil
+#EXTINF:-1 tvg-id="103" tvg-name="广西卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225570/10000100000000060000000000010525_0.smil
+#EXTINF:-1 tvg-id="79" tvg-name="贵州卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225580/10000100000000060000000000010530_0.smil
+#EXTINF:-1 tvg-id="79" tvg-name="贵州卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视
+rtsp://10.11.196.113/PLTV/88888888/224/3221225675/10000100000000060000000002613889_0.smil?
+#EXTINF:-1 tvg-id="79" tvg-name="贵州卫视4K" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864K.png",贵州卫视4K
+rtsp://10.11.196.113/PLTV/88888888/224/3221226183/712509594.smil?+
+#EXTINF:-1 tvg-id="93" tvg-name="河北卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",河北卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225582/10000100000000060000000000010531_0.smil
+#EXTINF:-1 tvg-id="100" tvg-name="河南卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225572/10000100000000060000000000010526_0.smil
+#EXTINF:-1 tvg-id="92" tvg-name="黑龙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225584/10000100000000060000000000010532_0.smil
+#EXTINF:-1 tvg-id="85" tvg-name="湖北卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225632/10000100000000060000000000010556_0.smil
+#EXTINF:-1 tvg-id="81" tvg-name="湖南卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225642/10000100000000060000000000010561_0.smil
+#EXTINF:-1 tvg-id="98" tvg-name="吉林卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225562/10000100000000060000000000010521_0.smil
+#EXTINF:-1 tvg-id="91" tvg-name="江苏卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225636/10000100000000060000000000010558_0.smil
+#EXTINF:-1 tvg-id="95" tvg-name="江西卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225590/10000100000000060000000000010535_0.smil
+#EXTINF:-1 tvg-id="95" tvg-name="江西卫视4K" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864K.png",江西卫视4K
+rtsp://10.11.196.113/PLTV/88888888/224/3221226172/712509600.smil?+鉴权信息....
+#EXTINF:-1 tvg-id="86" tvg-name="辽宁卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225626/10000100000000060000000000010553_0.smil
+#EXTINF:-1 tvg-id="86" tvg-name="辽宁卫视4K" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K.png",辽宁卫视4K
+rtsp://10.11.196.113/PLTV/88888888/224/3221226189/712509612.smil?+鉴权信息....
+#EXTINF:-1 tvg-id="101" tvg-name="内蒙古卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",内蒙古卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225548/10000100000000060000000000010514_0.smil
+#EXTINF:-1 tvg-id="108" tvg-name="宁夏卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png",宁夏卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225576/10000100000000060000000000010528_0.smil
+#EXTINF:-1 tvg-id="89" tvg-name="山东卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225628/10000100000000060000000000010554_0.smil
+#EXTINF:-1 tvg-id="109" tvg-name="山西卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png",山西卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225546/10000100000000060000000000010513_0.smil
+#EXTINF:-1 tvg-id="102" tvg-name="陕西卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",陕西卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225566/10000100000000060000000000010523_0.smil
+#EXTINF:-1 tvg-id="83" tvg-name="深圳卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225542/10000100000000060000000000010511_0.smil
+#EXTINF:-1 tvg-id="78" tvg-name="四川卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225592/10000100000000060000000000010536_0.smil
+#EXTINF:-1 tvg-id="84" tvg-name="天津卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",天津卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225560/10000100000000060000000000010520_0.smil
+#EXTINF:-1 tvg-id="84" tvg-name="天津卫视4K" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%864K.png",天津卫视4K
+rtsp://10.11.196.113/PLTV/88888888/224/3221226175/712509487.smil?+鉴权信息....
+#EXTINF:-1 tvg-id="106" tvg-name="西藏卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png",西藏卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225544/10000100000000060000000000010512_0.smil
+#EXTINF:-1 tvg-id="105" tvg-name="新疆卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png",新疆卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225550/10000100000000060000000000010515_0.smil
+#EXTINF:-1 tvg-id="94" tvg-name="云南卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225712/10000100000000060000000000018944_0.smil
+#EXTINF:-1 tvg-id="88" tvg-name="浙江卫视" group-title="卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225634/10000100000000060000000000010557_0.smil
+#EXTINF:-1 tvg-id="136" tvg-name="北京纪实科教" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png",北京纪实科教
+rtsp://10.11.187.39/PLTV/88888888/224/3221225591/10000100000000060000000000915794_0.smil
+#EXTINF:-1 tvg-name="北京KAKU少儿" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%8C%97%E4%BA%ACkaku%E5%B0%91%E5%84%BF.png",北京KAKU少儿
+rtsp://10.11.187.39/PLTV/88888888/224/3221225600/10000100000000060000000000010540_0.smil
+#EXTINF:-1 tvg-name="上海纪实人文" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png",上海纪实人文
+rtsp://10.11.187.39/PLTV/88888888/224/3221225589/10000100000000060000000000915793_0.smil
+#EXTINF:-1 tvg-id="96" tvg-name="东南卫视" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225573/10000100000000060000000000915785_0.smil
+#EXTINF:-1 tvg-id="159" tvg-name="广东嘉佳卡通" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png",广东嘉佳卡通
+rtsp://10.11.187.39/PLTV/88888888/224/3221225604/10000100000000060000000000010542_0.smil
+#EXTINF:-1 tvg-id="400" tvg-name="贵州公共" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E5%85%AC%E5%85%B1.png",贵州公共
+rtsp://10.11.187.39/PLTV/88888888/224/3221225547/10000100000000060000000000625232_0.smil
+#EXTINF:-1 tvg-id="401" tvg-name="贵州影视文艺" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png",贵州影视文艺
+rtsp://10.11.187.39/PLTV/88888888/224/3221225750/10000100000000060000000000687934_0.smil
+#EXTINF:-1 tvg-id="404" tvg-name="贵州科教健康" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E7%A7%91%E6%95%99%E5%81%A5%E5%BA%B7.png",贵州科教健康
+rtsp://10.11.187.39/PLTV/88888888/224/3221225555/10000100000000060000000000625239_0.smil
+#EXTINF:-1 tvg-name="贵州经济" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E7%BB%8F%E6%B5%8E.png",贵州经济
+rtsp://10.11.187.39/PLTV/88888888/224/3221225567/10000100000000060000000000674480_0.smil
+#EXTINF:-1 tvg-id="168" tvg-name="金鹰卡通" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png",金鹰卡通
+rtsp://10.11.187.39/PLTV/88888888/224/3221225602/10000100000000060000000000010541_0.smil
+#EXTINF:-1 tvg-id="169" tvg-name="金鹰纪实" group-title="地方" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png",金鹰纪实
+rtsp://10.11.187.39/PLTV/88888888/224/3221225593/10000100000000060000000000915795_0.smil
+#EXTINF:-1 tvg-name="CETV" group-title="教育" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CETV1.png",CETV
+rtsp://10.11.187.39/PLTV/88888888/224/3221225674/10000100000000060000000000018925_0.smil
+#EXTINF:-1 tvg-id="151" tvg-name="CETV1" group-title="教育" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CETV1.png",CETV1
+rtsp://10.11.187.39/PLTV/88888888/224/3221225585/10000100000000060000000000915791_0.smil
+#EXTINF:-1 tvg-name="财富天下" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png",财富天下
+rtsp://10.11.187.39/PLTV/88888888/224/3221225612/10000100000000060000000000010546_0.smil
+#EXTINF:-1 tvg-name="地理" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png",地理
+rtsp://10.11.187.39/PLTV/88888888/224/3221225686/10000100000000060000000000018931_0.smil
+#EXTINF:-1 tvg-name="动画" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%BB%91%E8%8E%93%E5%8A%A8%E7%94%BB.png",动画
+rtsp://10.11.187.39/PLTV/88888888/224/3221225672/10000100000000060000000000018924_0.smil
+#EXTINF:-1 tvg-id="342" tvg-name="动作影院" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png",动作影院
+rtsp://10.11.187.39/PLTV/88888888/224/3221225662/10000100000000060000000000018919_0.smil
+#EXTINF:-1 tvg-id="178" tvg-name="都市剧场" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png",都市剧场
+rtsp://10.11.187.39/PLTV/88888888/224/3221225523/10000100000000060000000000021068_0.smil
+#EXTINF:-1 tvg-id="360" tvg-name="古装剧场" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/NEWTV%E5%8F%A4%E8%A3%85%E5%89%A7%E5%9C%BA.png",古装剧场
+rtsp://10.11.187.39/PLTV/88888888/224/3221225684/10000100000000060000000000018930_0.smil
+#EXTINF:-1 tvg-name="贵阳1新闻综合" group-title="其它",贵阳1新闻综合
+rtsp://10.11.187.39/PLTV/88888888/224/3221225575/10000100000000060000000000915786_0.smil
+#EXTINF:-1 tvg-name="六盘水1" group-title="其它",六盘水1
+rtsp://10.11.187.39/PLTV/88888888/224/3221225754/10000100000000060000000000937269_0.smil
+#EXTINF:-1 tvg-name="贵阳2经济生活" group-title="其它",贵阳2经济生活
+rtsp://10.11.187.39/PLTV/88888888/224/3221225577/10000100000000060000000000915787_0.smil
+#EXTINF:-1 tvg-name="六盘水2" group-title="其它",六盘水2
+rtsp://10.11.187.39/PLTV/88888888/224/3221225756/10000100000000060000000000937270_0.smil
+#EXTINF:-1 tvg-name="贵阳3法制" group-title="其它",贵阳3法制
+rtsp://10.11.187.39/PLTV/88888888/224/3221225579/10000100000000060000000000915788_0.smil
+#EXTINF:-1 tvg-name="贵阳5旅游生活" group-title="其它",贵阳5旅游生活
+rtsp://10.11.187.39/PLTV/88888888/224/3221225583/10000100000000060000000000915790_0.smil
+#EXTINF:-1 tvg-name="贵阳都市" group-title="其它",贵阳都市
+rtsp://10.11.187.39/PLTV/88888888/224/3221225581/10000100000000060000000000915789_0.smil
+#EXTINF:-1 tvg-id="403" tvg-name="贵州法制" group-title="其它",贵州法制
+rtsp://10.11.187.39/PLTV/88888888/224/3221225553/10000100000000060000000000625238_0.smil
+#EXTINF:-1 tvg-name="贵州移动电视" group-title="其它",贵州移动电视
+rtsp://10.11.187.39/PLTV/88888888/224/3221225762/10000100000000060000000001024357_0.smil
+#EXTINF:-1 tvg-id="236" tvg-name="国学" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%9B%BD%E5%AD%A6.png",国学
+rtsp://10.11.187.39/PLTV/88888888/224/3221225676/10000100000000060000000000018926_0.smil
+#EXTINF:-1 tvg-id="517" tvg-name="家庭影院" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",家庭影院
+rtsp://10.11.187.39/PLTV/88888888/224/3221225660/10000100000000060000000000018918_0.smil
+#EXTINF:-1 tvg-name="家有购物" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%AE%B6%E6%9C%89%E8%B4%AD%E7%89%A9.png",家有购物
+rtsp://10.11.187.39/PLTV/88888888/224/3221225565/10000100000000060000000000674479_0.smil
+#EXTINF:-1 tvg-id="574" tvg-name="经典电影" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1.png",经典电影
+rtsp://10.11.187.39/PLTV/88888888/224/3221225700/10000100000000060000000000018938_0.smil
+#EXTINF:-1 tvg-id="267" tvg-name="精选" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E7%B2%BE%E9%80%89.png",精选
+rtsp://10.11.187.39/PLTV/88888888/224/3221225680/10000100000000060000000000018928_0.smil
+#EXTINF:-1 tvg-id="361" tvg-name="军旅剧场" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/NEWTV%E5%86%9B%E6%97%85%E5%89%A7%E5%9C%BA.png",军旅剧场
+rtsp://10.11.187.39/PLTV/88888888/224/3221225656/10000100000000060000000000018916_0.smil
+#EXTINF:-1 tvg-name="军事" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/NEWTV%E5%86%9B%E4%BA%8B%E8%AF%84%E8%AE%BA.png",军事
+rtsp://10.11.187.39/PLTV/88888888/224/3221225678/10000100000000060000000000018927_0.smil
+#EXTINF:-1 tvg-id="573" tvg-name="热播剧场" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV%E7%83%AD%E6%92%AD%E5%89%A7%E5%9C%BA.png",热播剧场
+rtsp://10.11.187.39/PLTV/88888888/224/3221225702/10000100000000060000000000018939_0.smil
+#EXTINF:-1 tvg-name="少儿动画" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV%E5%B0%91%E5%84%BF%E5%8A%A8%E7%94%BB.png",少儿动画
+rtsp://10.11.187.39/PLTV/88888888/224/3221225708/10000100000000060000000000018942_0.smil
+#EXTINF:-1 tvg-name="武术" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png",武术
+rtsp://10.11.187.39/PLTV/88888888/224/3221225670/10000100000000060000000000018923_0.smil
+#EXTINF:-1 tvg-id="186" tvg-name="武侠剧场" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV%E7%83%AD%E6%92%AD%E5%89%A7%E5%9C%BA.png",武侠剧场
+rtsp://10.11.187.39/PLTV/88888888/224/3221225666/10000100000000060000000000018921_0.smil
+#EXTINF:-1 tvg-id="337" tvg-name="喜剧影院" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png",喜剧影院
+rtsp://10.11.187.39/PLTV/88888888/224/3221225664/10000100000000060000000000018920_0.smil
+#EXTINF:-1 tvg-name="音乐现场" group-title="其它",音乐现场
+rtsp://10.11.187.39/PLTV/88888888/224/3221225682/10000100000000060000000000018929_0.smil
+#EXTINF:-1 tvg-id="252" tvg-name="足球" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B6%B3%E7%90%83%E9%A2%91%E9%81%93.png",足球
+rtsp://10.11.187.39/PLTV/88888888/224/3221225668/10000100000000060000000000018922_0.smil
+#EXTINF:-1 tvg-id="143" tvg-name="CCTV兵器科技" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png",CCTV兵器科技
+rtsp://10.11.187.39/PLTV/88888888/224/3221225563/10000100000000060000000000674478_0.smil
+#EXTINF:-1 tvg-id="142" tvg-name="CCTV风云音乐" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png",CCTV风云音乐
+rtsp://10.11.187.39/PLTV/88888888/224/3221225559/10000100000000060000000000674476_0.smil
+#EXTINF:-1 tvg-id="141" tvg-name="CCTV世界地理" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png",CCTV世界地理
+rtsp://10.11.187.39/PLTV/88888888/224/3221225561/10000100000000060000000000674477_0.smil
+#EXTINF:-1 tvg-name="IPTV3＋" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV3%2B.png",IPTV3＋
+rtsp://10.11.187.39/PLTV/88888888/224/3221225706/10000100000000060000000000018941_0.smil
+#EXTINF:-1 tvg-id="402" tvg-name="贵州大众生活" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E8%B4%B5%E5%B7%9E%E5%A4%A7%E4%BC%97%E7%94%9F%E6%B4%BB.png",贵州大众生活
+rtsp://10.11.187.39/PLTV/88888888/224/3221225752/10000100000000060000000000695224_0.smil
+#EXTINF:-1 tvg-name="IPTV5＋" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV5%2B.png",IPTV5＋
+rtsp://10.11.187.39/PLTV/88888888/224/3221225543/10000100000000060000000000591967_0.smil
+#EXTINF:-1 tvg-name="IPTV5＋" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV5%2B.png",IPTV5＋
+rtsp://10.11.187.39/PLTV/88888888/224/3221225521/10000100000000060000000000015607_0.smil
+#EXTINF:-1 tvg-name="IPTV6＋" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV6%2B.png",IPTV6＋
+rtsp://10.11.187.39/PLTV/88888888/224/3221225704/10000100000000060000000000018940_0.smil
+#EXTINF:-1 tvg-name="IPTV8＋" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/IPTV8%2B.png",IPTV8＋
+rtsp://10.11.187.39/PLTV/88888888/224/3221225698/10000100000000060000000000018937_0.smil
+#EXTINF:-1 tvg-name="IPTV法治" group-title="其它" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E6%B2%B3%E5%8D%97%E6%B3%95%E6%B2%BB.png",IPTV法治
+rtsp://10.11.187.39/PLTV/88888888/224/3221225692/10000100000000060000000000018934_0.smil
+#EXTINF:-1 tvg-name="VSPN全电竞" group-title="其它",VSPN全电竞
+rtsp://10.11.187.39/PLTV/88888888/224/3221225758/10000100000000060000000000964875_0.smil
