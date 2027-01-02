@@ -155,7 +155,7 @@ CGTN英语,CGTN
 CGTN英语,CGTN
 国视英语,CGTN
 CGTN,CGTN
-CGTN西班牙语,CGTN西语
+CGNT西语,CGTN西语
 CGTN西班牙语,CGTN西语
 CGTN西班牙语,CGTN西语
 CGTN西班牙,CGTN西语
@@ -167,6 +167,7 @@ cgtnfrench,CGTN法语
 CGTNFrancais,CGTN法语
 CGTN法语,CGTN法语
 CGTN法语,CGTN法语
+CGNT法语,CGTN法语
 国视法语,CGTN法语
 cgtnru,CGTN俄语
 CGTNRussian,CGTN俄语
@@ -303,7 +304,7 @@ BTV科教,北京纪实科教
 BRTV科教,北京纪实科教
 BTV冬奥纪实,北京纪实科教
 北京纪实,北京纪实科教
-北京纪实,北京纪实科教
+纪实科教,北京纪实科教
 BTV纪实,北京纪实科教
 BRTV纪实科教,北京纪实科教
 BRTV冬奥纪实,北京纪实科教
@@ -530,6 +531,7 @@ DMC电影
 陕西秦腔
 陕西乐家购物,乐家购物
 陕西体育休闲
+陕西农林,农林卫视
 陕西农林卫视,农林卫视
 陕西西部电影,西部电影
 陕西新闻
@@ -546,6 +548,7 @@ SCTV科教,四川科教
 SCTV7,四川妇儿
 SCTV8,四川科教
 SCTV9,四川乡村
+SCTV乡村,四川乡村
 四川乡村,四川乡村
 SCTV10,四川峨眉电影
 峨眉电影,四川峨眉电影
